@@ -32,6 +32,6 @@ properties:
     default: 0xDA
     description: |
       ITIME value in TIMING register determines integration time.
-      Lower values result in longer integration time and higher resolution.
-      Used as start value; can be changed at runtime.
+      Higher values result in longer integration time and
+      increased accuracy.
       The default corresponds to the reset value of the TIMING register.
